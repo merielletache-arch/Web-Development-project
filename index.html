@@ -1,0 +1,44 @@
+      <!DOCTYPE html>
+<html>
+  <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width,  initial-scale=1.0">
+     <meta name="aurthor" content="Tache Merielle">
+     
+    <title>My first Website</title>
+     <meta name="description" content="Best form application for Genz">
+     
+     <meta name="robots" content="index,follow">
+     <meta property="og:title" content="Bio Explorer"
+     <meta property="og:description" content="Learn biology like a Pro"
+     <meta property="og:image" content="https://Bio Explorer.com/images/preview.png">
+  </head>
+     
+ <body>
+     <h1>You Have To Work</h1>
+    <label for="name">Name:</label>
+    <input type="text" id="name" placeholder="Type your name" autofocus>
+    <br><br>
+    
+    <button id="submitBtn" disabled>Submit</buttton>
+    <br><br>
+    
+    
+    <div id="SecretMessage" hidden>I love you</div>
+    <button onclick="document.getElementById('SecretMessage').hidden = false"> Show Hidden Message</button>
+    <br><br>
+    
+    <script>
+    const input = document.getElementById("name");
+    const button = document.getElementById("submitBtn");
+    
+    input.addEventListener("input", function() {
+      if (input.value.trim() !== "") {
+        button.disabled = false;
+      }else{
+        button.disabled = true;
+      }
+    })
+    </script>
+ </body>
+</html>
